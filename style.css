@@ -343,3 +343,14 @@ footer{
         font-size: 0.82rem;
     }
 }
+
+.meta a{
+    color:var(--accent);
+    text-decoration:none;
+    word-break:break-all;
+}
+
+.meta a:hover,
+.meta a:focus-visible{
+    text-decoration:underline;
+}
