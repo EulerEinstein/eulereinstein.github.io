@@ -7,7 +7,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Mohamad Afif Irfan | Software Engineer Portfolio</title>
+<title>Mohamad Afif Irfan | Backend Developer Portfolio</title>
 
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
@@ -27,7 +27,7 @@
         <li><a href="#experience">Experience</a></li>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#education">Education</a></li>
-        <li><a href="#development">Development</a></li>
+        <li><a href="#development">Certifications</a></li>
         <li><a href="#languages">Languages</a></li>
       </ul>
     </nav>
@@ -42,7 +42,7 @@
     </div>
     <div class="hero-text">
       <h1>Mohamad Afif Irfan</h1>
-      <p><strong>Software Engineer | Application Development &amp; Automation</strong></p>
+      <p><strong>Backend Developer | Node.js, Express.js, REST APIs, MongoDB, MySQL</strong></p>
       <div class="contact-line">
         📍 Selangor, Malaysia<br>
         <a class="contact-link email-link" href="mailto:mohamad.ai.binabdulhalim@gmail.com" aria-label="Email Mohamad Afif Irfan"><span class="contact-icon" aria-hidden="true">✉</span><span class="contact-link-text"><span class="contact-label">Email</span><span class="contact-value">mohamad.ai.binabdulhalim@gmail.com</span></span><span class="contact-arrow" aria-hidden="true">↗</span></a><br>
@@ -58,10 +58,10 @@
     <h2 class="title">Professional Summary</h2>
     <div class="card">
       <p>
-        Software-focused engineering graduate with hands-on experience developing a Python desktop application,
-        backend project work, and Flutter mobile apps. Experienced in software and robot testing, data collection
-        automation, visualisation, and translating stakeholder requirements into practical tools. Combines
-        application development with technical troubleshooting, system integration, and engineering coordination.
+        Backend developer with a B.Eng. in Mechatronics and over two years of engineering experience delivering
+        multi-vendor systems on schedule. Builds secure REST APIs with Node.js, Express.js and MongoDB. As a side
+        project, created Kirapad, an Android finance app now in closed testing with 20+ testers. Currently preparing
+        for the AWS Certified Solutions Architect – Associate exam.
       </p>
     </div>
   </div>
@@ -74,40 +74,60 @@
 
     <div class="card">
       <div class="job-header">
-        <div class="position">Python Garden-Map Builder</div>
-        <div class="company">Python · Tkinter · Matplotlib · NumPy · PyYAML · PyInstaller</div>
-        <div class="meta">Developed during STIHL internship</div>
+        <div class="position">Contact Manager REST API</div>
+        <div class="company">Node.js · Express.js · MongoDB · Mongoose · JWT · bcrypt</div>
+        <div class="meta"><a href="https://github.com/EulerEinstein/E_NodeJS_Project3_ContactManagement" target="_blank" rel="noopener noreferrer">github.com/EulerEinstein/E_NodeJS_Project3_ContactManagement</a></div>
       </div>
       <ul>
-        <li>Independently developed most of a desktop tool for creating garden maps for a lawn-mowing robot simulation.</li>
-        <li>Worked with supervisors and teammates to clarify requirements and shape the tool around the intended workflow.</li>
-        <li>Packaged the application as a Windows executable using PyInstaller.</li>
+        <li>Designed and built a RESTful API with 8 endpoints across user and contact resources.</li>
+        <li>Implemented stateless JWT authentication with bcrypt password hashing, so credentials are never stored in plain text.</li>
+        <li>Added ownership-based authorization: each contact query is limited to the logged-in user, preventing access to other users’ data.</li>
+        <li>Designed Mongoose schemas for users and contacts, handled errors in one central place, and tested every endpoint with Thunder Client.</li>
       </ul>
     </div>
 
     <div class="card">
       <div class="job-header">
-        <div class="position">Library Management System</div>
-        <div class="company">Node.js · Express.js · MySQL · Sequelize · EJS</div>
-        <div class="meta">Status: Runs locally; not deployed online</div>
+        <div class="position">Library Management System API</div>
+        <div class="company">Node.js · Express.js · MySQL · Sequelize · Passport · bcrypt · Swagger</div>
+        <div class="meta"><a href="https://github.com/EulerEinstein/E_NodeJS_Project2_LibraryManagementSystem" target="_blank" rel="noopener noreferrer">github.com/EulerEinstein/E_NodeJS_Project2_LibraryManagementSystem</a></div>
       </div>
       <ul>
-        <li>Built CRUD workflows and REST API endpoints for library management.</li>
-        <li>Implemented Sequelize models, authentication and authorization, input validation, and error handling.</li>
-        <li>Added search, filtering, and pagination functionality.</li>
+        <li>Built a RESTful library API on MySQL with Sequelize ORM, exposing 27 endpoints for books, lending, transactions, users, roles and staff.</li>
+        <li>Designed role-based access control with four permissions: every request is checked for login, staff status and permission, returning 401 or 403.</li>
+        <li>Kept book availability and lending history in step by saving every lend and return in a single database transaction, and blocked double lends with 409 Conflict.</li>
+        <li>Secured logins with Passport session authentication and bcrypt-hashed passwords that are never sent back in responses.</li>
+        <li>Validated every request with custom middleware and centralized JSON error handling, and documented every route with Swagger (OpenAPI).</li>
       </ul>
     </div>
 
     <div class="card">
       <div class="job-header">
-        <div class="position">Muslim Prayer Times Mobile App</div>
-        <div class="company">Flutter · Dart · Local Storage</div>
-        <div class="meta">Status: In development; tested locally</div>
+        <div class="position">Weather Forecast Web App</div>
+        <div class="company">Node.js · Express.js · EJS · REST APIs · dotenv · Vercel</div>
+        <div class="meta">Backend deployed on Vercel | <a href="https://github.com/EulerEinstein/E_NodeJS_Project1_WeatherApp" target="_blank" rel="noopener noreferrer">github.com/EulerEinstein/E_NodeJS_Project1_WeatherApp</a></div>
       </div>
       <ul>
-        <li>Developing a mobile app featuring prayer schedules, a next-prayer countdown, and daily duas.</li>
-        <li>Organising the app using a feature-based structure.</li>
-        <li>Backend integration has not yet been implemented.</li>
+        <li>Built and deployed a server-rendered Express.js app that returns current conditions and an hourly forecast for any location.</li>
+        <li>Connected two third-party REST APIs in one request flow: OpenCage geocoding first, then Open-Meteo forecasts.</li>
+        <li>Handled unknown locations and failed external API calls with clear error messages for users.</li>
+        <li>Stored API keys in environment variables (dotenv), keeping them out of the source code.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <div class="job-header">
+        <div class="position">Kirapad – Offline Expense and Budget Tracker (Android)</div>
+        <div class="company">Flutter · Dart · SQLite</div>
+        <div class="meta">Side project, solo developer | 2026 – Present</div>
+      </div>
+      <ul>
+        <li>Developed an Android finance app as a solo developer, taking it from idea to Google Play closed testing with 20+ testers.</li>
+        <li>Organized each feature into clean-architecture layers (data, domain, presentation) with BLoC/Cubit state management and get_it dependency injection.</li>
+        <li>Protected financial data with versioned SQLite schema migrations that back up data first and roll back if totals do not match.</li>
+        <li>Prevented floating-point rounding errors by storing money as integer minor units.</li>
+        <li>Tested every change with 370+ unit and widget tests and a GitHub Actions CI pipeline.</li>
+        <li>Made the product decisions, from roadmap to pricing, and designed the app for privacy: all data stays on the device.</li>
       </ul>
     </div>
   </div>
@@ -120,40 +140,47 @@
 
     <div class="card">
       <div class="job-header">
-        <div class="position">Technical Executive — Field Engineering &amp; Combat Systems Support</div>
-        <div class="company">Lumut Naval Shipyard (LUNAS)</div>
+        <div class="position">Technical Executive</div>
+        <div class="company">Lumut Naval Shipyard (LUNAS) — Combat System, Radar and Sonar Systems</div>
         <div class="meta">Perak, Malaysia | July 2024 – August 2026</div>
       </div>
       <ul>
-        <li>Supported field installation, testing, troubleshooting, and commissioning preparation for naval combat systems aboard a Malaysian naval vessel.</li>
-        <li>Coordinated site readiness, mechanical installation, cable termination and testing, and connection troubleshooting.</li>
-        <li>Supported OEM remote configuration activities and worked with technical teams to resolve system issues.</li>
+        <li>Led the installation and commissioning project, planning work to a fixed timeline and coordinating with the OEM to finish on schedule.</li>
+        <li>Coordinated multi-vendor installation of surveillance, navigation and fire-control radars and sonar systems on three Littoral Combat Ships.</li>
+        <li>Supported Thales and Rheinmetall engineers in commissioning and acceptance tests; represented the company at a factory acceptance test in the UK.</li>
+        <li>Assisted OEMs with system configuration and remote access, and reported system status and faults.</li>
+        <li>Diagnosed equipment faults on board and recommended fixes to prevent repeat failures.</li>
+        <li>Trained 6 new technical executives, technicians and interns in onboard and workshop tasks.</li>
       </ul>
     </div>
 
     <div class="card">
       <div class="job-header">
-        <div class="position">PROTÉGÉ-GEES</div>
-        <div class="company">PETRONAS — Offshore Project Management</div>
+        <div class="position">PROTÉGÉ-GEES Programme</div>
+        <div class="company">PETRONAS — Offshore Project Delivery</div>
         <div class="meta">Kuala Lumpur, Malaysia | November 2023 – June 2024</div>
       </div>
       <ul>
-        <li>Automated tracking of hundreds of offshore wind turbine engineering deliverables using an Excel dashboard with due-date countdowns, overdue flags, and progress summaries.</li>
-        <li>Worked with engineering teams to define scope of work for an oil and gas production-improvement modification project during tender preparation.</li>
+        <li>Built an Excel dashboard tracking about 180 engineering deliverables, with deadline countdowns and overdue flags.</li>
+        <li>Supported EPCIC planning for a low-speed wind turbine pilot research project.</li>
+        <li>Defined a clear scope of work for an oil and gas tender by coordinating with about 7–8 engineers across mechanical, electrical, piping, structural, commissioning and safety disciplines, resulting in a smooth tendering process and an on-time submission.</li>
+        <li>Researched wind turbine companies and compiled project data for manpower analysis.</li>
       </ul>
     </div>
 
     <div class="card">
       <div class="job-header">
-        <div class="position">Test Engineer Intern</div>
-        <div class="company">STIHL</div>
+        <div class="position">Test and Validation Intern</div>
+        <div class="company">ANDREAS STIHL AG &amp; Co. KG — R&amp;D, Lawn Mowing Robot</div>
         <div class="meta">Waiblingen, Germany | April 2022 – September 2022</div>
       </div>
       <ul>
-        <li>Tested lawn-mowing robot behaviour and companion mobile app functionality on Android and iOS against product requirements.</li>
-        <li>Independently developed a Python garden-map builder using Tkinter, Matplotlib, NumPy, and PyYAML, working with supervisors and teammates to gather requirements and packaging it with PyInstaller.</li>
-        <li>Created C-like scripts within Vector CANape to remotely retrieve mapping data from internet-connected robots, reducing collection time from about 1–2 hours to around 10 minutes per robot.</li>
-        <li>Built a MATLAB App Designer dashboard to visualise and compare motor behaviour during endurance testing.</li>
+        <li>Reduced simulated test-garden setup time from 1–2 weeks to a few hours by independently building a Python desktop app (Tkinter, Matplotlib).</li>
+        <li>Reduced mapping-data collection from 1–2 hours to about 10 minutes per robot with scripts that pulled the data remotely (Vector CANape).</li>
+        <li>Developed test automation scripts in C with PROVETech:TA and CANape.</li>
+        <li>Tested the robot and its Android and iOS companion app against product requirements.</li>
+        <li>Supported the team daily in hardware-in-the-loop (HiL), software-in-the-loop (SiL) and integration testing.</li>
+        <li>Built a MATLAB dashboard to compare motor behaviour across endurance tests.</li>
       </ul>
     </div>
   </div>
@@ -164,52 +191,51 @@
   <div class="container">
     <h2 class="title">Technical Skills</h2>
 
-    <h4>Languages</h4>
+    <h4>Programming</h4>
     <div class="skills">
-      <div class="skill">Python</div>
       <div class="skill">JavaScript</div>
-      <div class="skill">C++</div>
+      <div class="skill">Python</div>
       <div class="skill">SQL</div>
       <div class="skill">Dart</div>
+      <div class="skill">C++</div>
+      <div class="skill">C</div>
     </div>
 
-    <h4>Application Development</h4>
-    <div class="skills">
-      <div class="skill">Flutter</div>
-      <div class="skill">Tkinter</div>
-      <div class="skill">EJS</div>
-      <div class="skill">HTML</div>
-      <div class="skill">CSS</div>
-      <div class="skill">Node-RED</div>
-    </div>
-
-    <h4>Backend &amp; Data</h4>
+    <h4>Backend</h4>
     <div class="skills">
       <div class="skill">Node.js</div>
       <div class="skill">Express.js</div>
       <div class="skill">REST APIs</div>
-      <div class="skill">MySQL</div>
+      <div class="skill">JWT Authentication</div>
       <div class="skill">MongoDB</div>
-      <div class="skill">Sequelize ORM</div>
+      <div class="skill">MySQL</div>
+      <div class="skill">SQLite</div>
     </div>
 
-    <h4>Automation &amp; Visualisation</h4>
+    <h4>Frontend &amp; Mobile</h4>
     <div class="skills">
-      <div class="skill">Matplotlib</div>
-      <div class="skill">NumPy</div>
-      <div class="skill">PyYAML</div>
-      <div class="skill">PyInstaller</div>
-      <div class="skill">MATLAB App Designer</div>
-      <div class="skill">Excel Dashboards</div>
+      <div class="skill">React</div>
+      <div class="skill">HTML</div>
+      <div class="skill">CSS</div>
+      <div class="skill">EJS</div>
+      <div class="skill">Flutter</div>
     </div>
 
-    <h4>Testing &amp; Tools</h4>
+    <h4>Practices &amp; Tools</h4>
     <div class="skills">
-      <div class="skill">Requirements-Based Testing</div>
-      <div class="skill">Functional Validation</div>
-      <div class="skill">Vector CANape</div>
+      <div class="skill">Automated Testing</div>
+      <div class="skill">CI with GitHub Actions</div>
       <div class="skill">Git</div>
-      <div class="skill">GitHub</div>
+      <div class="skill">Clean Architecture</div>
+    </div>
+
+    <h4>Engineering</h4>
+    <div class="skills">
+      <div class="skill">System Integration</div>
+      <div class="skill">HiL and SiL Testing</div>
+      <div class="skill">Commissioning</div>
+      <div class="skill">OPC UA</div>
+      <div class="skill">MATLAB</div>
     </div>
   </div>
 </section>
@@ -222,24 +248,32 @@
       <h3>Technische Hochschule Würzburg-Schweinfurt (THWS)</h3>
       <div class="meta">Bachelor of Engineering in Mechatronics | Germany | October 2018 – September 2023</div>
       <ul>
-        <li>Focus areas: Automation and Robotics; Automated Systems and Human–Machine Interaction.</li>
-        <li>Bachelor thesis: Commissioning of a Linear-Axis Machine using Node-RED as a UI dashboard.</li>
-        <li>Software engineering coursework in C++ and object-oriented programming.</li>
-        <li>University team project implemented Python testing and communication logic for medical-device serial data, with a Raspberry Pi translating device status into LED signals.</li>
+        <li>Final grade: 1.7, "good" (German scale, where 1.0 is the highest).</li>
+        <li>Top marks (1.0) in Logical Control and Software Engineering, Microcomputer Systems, and Embedded Systems and Fieldbuses.</li>
+        <li>Thesis (grade 1.3): virtual commissioning of a linear axis machine. Connected a simulated machine, a virtual controller and a dashboard over OPC UA, then ran the same control program on the real machine.</li>
+        <li>Coursework in C++ and object-oriented programming; team project that read medical-device serial data in Python on a Raspberry Pi.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Earlier Education</h3>
+      <ul>
+        <li>Cambridge A-Levels, 3 A's — German-Malaysian Institute, 2018</li>
+        <li>SPM, 11 A's — MRSM Kepala Batas, 2015</li>
+        <li>German intensive course, DSH-2 (C1) — University of Mannheim, 2018</li>
       </ul>
     </div>
   </div>
 </section>
 
-<!-- PROFESSIONAL DEVELOPMENT -->
+<!-- CERTIFICATIONS AND TRAINING -->
 <section id="development">
   <div class="container">
-    <h2 class="title">Professional Development</h2>
+    <h2 class="title">Certifications and Training</h2>
     <div class="card">
       <ul>
-        <li><strong>TalentLabs</strong> — Certified Associate in Back-End Development programme, ongoing.</li>
-        <li><strong>AWS Solutions Architect – Associate (SAA-C03)</strong> — Exam preparation in progress; target exam December 2026. Not yet certified.</li>
-        <li><strong>Flutter</strong> — Udemy project-based learning.</li>
+        <li><strong>AWS Certified Solutions Architect – Associate (SAA-C03)</strong> — In preparation, exam planned for December 2026.</li>
+        <li><strong>TalentLabs Back-End Development programme</strong> — September 2026 – December 2026 (ongoing).</li>
+        <li><strong>Flutter</strong> — Project-based course (Udemy).</li>
       </ul>
     </div>
   </div>
@@ -251,11 +285,11 @@
     <h2 class="title">Languages</h2>
     <div class="skills">
       <div class="skill"><strong>Malay</strong><br>Native</div>
-      <div class="skill"><strong>English</strong><br>Professional working proficiency</div>
-      <div class="skill"><strong>German</strong><br>Conversational speaking; everyday reading and some technical terminology</div>
+      <div class="skill"><strong>English</strong><br>Professional</div>
+      <div class="skill"><strong>German</strong><br>Upper intermediate (around B2)</div>
     </div>
     <div class="card">
-      <p>Completed a six-month intensive German language course through C1 level at the University of Mannheim and passed the DSH-2 examination.</p>
+      <p>Completed a six-month intensive German language course at the University of Mannheim and passed the DSH-2 (C1) examination.</p>
     </div>
   </div>
 </section>
